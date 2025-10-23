@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nông Sản Sạch — Landing Page</title>
+  <meta name="description" content="Nông Sản Sạch - Sản phẩm hữu cơ, tươi ngon, giao nhanh." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo" aria-label="Nông Sản Sạch - Trang chủ">
+        <!-- SVG Logo: chữ nhật, lá + mái nhà -->
+        <svg width="180" height="48" viewBox="0 0 180 48" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="false">
+          <rect width="180" height="48" rx="8" fill="#ffffff" />
+          <!-- house roof -->
+          <g transform="translate(12,6)" fill="none" stroke="#2E7D32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M8 18 L20 6 L32 18" />
+            <rect x="14" y="12" width="8" height="8" rx="1" fill="#2E7D32" />
+          </g>
+          <!-- leaf -->
+          <g transform="translate(70,6)">
+            <path d="M24 6c-8 0-14 6-14 14s6 14 14 14c0 0 10-8 14-18-4-10-14-10-14-10z" fill="#43A047"/>
+            <path d="M24 6c-6 6-8 10-8 18 0 8 8 14 14 14" fill="#2E7D32" opacity="0.2"/>
+          </g>
+          <!-- text -->
+          <text x="120" y="31" font-family="Segoe UI, Roboto, Arial" font-size="14" fill="#2E7D32">Nông Sản Sạch</text>
+        </svg>
+      </a>
+
+      <nav class="nav">
+        <a href="#benefits">Lợi ích</a>
+        <a href="#products">Sản phẩm</a>
+        <a href="#process">Quy trình</a>
+        <a href="#contact" class="btn-secondary">Liên hệ</a>
+      </nav>
+
+      <a href="#products" class="btn-primary header-cta">Mua Ngay</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-content">
+        <h1>Nông Sản Sạch — Tươi Ngon Từ Nông Trại Đến Bàn Ăn</h1>
+        <p class="lead">Sản phẩm hữu cơ, kiểm soát tại nguồn, giao nhanh trong ngày. Chúng tôi giúp gia đình bạn ăn ngon — an toàn — tiết kiệm.</p>
+        <div class="hero-ctas">
+          <a href="#products" class="btn-primary">Xem Sản Phẩm</a>
+          <a href="#contact" class="btn-outline">Đăng Ký Nhận Tin</a>
+        </div>
+      </div>
+      <div class="hero-media" aria-hidden="true">
+        <!-- Thay bằng ảnh thực tế khi deploy -->
+        <div class="mock-card">
+          <div class="mock-img">Hình ảnh sản phẩm</div>
+          <ul class="features">
+            <li>Hữu cơ</li>
+            <li>Không thuốc trừ sâu</li>
+            <li>Giao nhanh</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefits / USP -->
+  <section id="benefits" class="section">
+    <div class="container">
+      <h2 class="section-title">Vì sao chọn Nông Sản Sạch?</h2>
+      <div class="grid grid-3">
+        <div class="card">
+          <h3>Kiểm soát tại nguồn</h3>
+          <p>Đối tác nông trại được chọn lọc, kiểm tra chất lượng định kỳ.</p>
+        </div>
+        <div class="card">
+          <h3>Tươi trong ngày</h3>
+          <p>Thu hoạch & đóng gói nhanh — giao tới tay khách hàng luôn tươi mới.</p>
+        </div>
+        <div class="card">
+          <h3>Giá minh bạch</h3>
+          <p>Giá chuẩn, không chi phí ẩn, nhiều gói tiết kiệm cho gia đình.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section id="products" class="section">
+    <div class="container">
+      <h2 class="section-title">Sản phẩm nổi bật</h2>
+      <p class="muted">Click vào sản phẩm để xem chi tiết</p>
+
+      <div class="products-grid" id="productsGrid">
+        <!-- Sample product cards: data-* chứa thông tin modal -->
+        <article class="product-card" data-id="p1" data-name="Rau cải organic" data-price="45.000₫/kg" data-desc="Rau cải được trồng theo tiêu chuẩn hữu cơ, không phân thuốc, thu hoạch tươi trong hôm." data-img="">
+          <div class="pc-thumb">Rau cải</div>
+          <div class="pc-body">
+            <h3>Rau cải organic</h3>
+            <p class="price">45.000₫/kg</p>
+            <button class="btn-outline view-detail">Xem chi tiết</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="p2" data-name="Cà chua đỏ mọng" data-price="60.000₫/kg" data-desc="Cà chua chín cây, ngọt vị, thích hợp ăn tươi và nấu nướng." data-img="">
+          <div class="pc-thumb">Cà chua</div>
+          <div class="pc-body">
+            <h3>Cà chua đỏ</h3>
+            <p class="price">60.000₫/kg</p>
+            <button class="btn-outline view-detail">Xem chi tiết</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="p3" data-name="Gừng tươi sạch" data-price="80.000₫/kg" data-desc="Gừng nhà trồng, thơm, thích hợp làm gia vị và dược liệu." data-img="">
+          <div class="pc-thumb">Gừng</div>
+          <div class="pc-body">
+            <h3>Gừng tươi</h3>
+            <p class="price">80.000₫/kg</p>
+            <button class="btn-outline view-detail">Xem chi tiết</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal: product detail -->
+  <div id="productModal" class="modal" aria-hidden="true" role="dialog" aria-labelledby="modalTitle">
+    <div class="modal-overlay" data-close="true"></div>
+    <div class="modal-panel" role="document">
+      <button class="modal-close" aria-label="Đóng" data-close="true">&times;</button>
+      <div class="modal-content">
+        <div class="modal-media" id="modalImg">Ảnh</div>
+        <div class="modal-info">
+          <h3 id="modalTitle">Tên sản phẩm</h3>
+          <p class="modal-price" id="modalPrice"></p>
+          <p id="modalDesc"></p>
+          <div class="modal-actions">
+            <button id="addToCart" class="btn-primary">Thêm vào giỏ</button>
+            <a href="#contact" class="btn-outline">Liên hệ đặt hàng</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Process -->
+  <section id="process" class="section">
+    <div class="container">
+      <h2 class="section-title">Quy trình đơn giản</h2>
+      <div class="grid grid-3">
+        <div class="step">
+          <h4>1. Đặt hàng</h4>
+          <p>Chọn sản phẩm, đặt hàng trực tuyến hoặc gọi hotline.</p>
+        </div>
+        <div class="step">
+          <h4>2. Kiểm tra & đóng gói</h4>
+          <p>Kiểm tra chất lượng, đóng gói an toàn.</p>
+        </div>
+        <div class="step">
+          <h4>3. Giao tận nơi</h4>
+          <p>Giao nhanh, theo dõi đơn hàng trực tuyến.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact" class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <h4>Nông Sản Sạch</h4>
+        <p>Địa chỉ: [Địa chỉ mẫu] • Hotline: 0123 456 789</p>
+      </div>
+      <div>
+        <h5>Chính sách</h5>
+        <ul class="link-list">
+          <li><a href="#">Giao hàng</a></li>
+          <li><a href="#">Đổi trả</a></li>
+          <li><a href="#">Bảo mật</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Đăng ký</h5>
+        <p>Nhận tin khuyến mãi và chương trình đặc biệt.</p>
+        <form id="subscribeForm" class="subscribe-form">
+          <input type="email" name="email" placeholder="Email của bạn" required />
+          <button class="btn-primary" type="submit">Đăng ký</button>
+        </form>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p class="muted">© <span id="year"></span> Nông Sản Sạch — All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
